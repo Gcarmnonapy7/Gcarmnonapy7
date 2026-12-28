@@ -6,7 +6,7 @@ My professional work revolves around designing reliable data architectures. Outs
 
 **Highlights:**
 
-- Data Engineering Analyst at Avanade, working with Microsoft Fabric, Azure, Apache Spark, Python, and SQL.
+- Data Engineering Analyst, working with Microsoft Fabric, Azure, Apache Spark, Python, and SQL.
 - Microsoft Certified: Fabric Data Engineer Associate (DP-700).
 - Creator of [MorphosML](https://github.com/MorphosML/MorphosML), a C++17 machine learning library with Python bindings.
 - Studying Computer Science at FIAP, and volunteering with Statistics Without Borders.
