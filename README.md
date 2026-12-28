@@ -1,6 +1,6 @@
 # Gabriel Carmona
 
-Data Engineer at Avanade, focused on distributed systems, scalable data platforms, and cloud infrastructure. I enjoy building software that explores the intersection of computer science, mathematics, and engineering.
+Data Engineer, focused on distributed systems, scalable data platforms, and cloud infrastructure. I enjoy building software that explores the intersection of computer science, mathematics, and engineering.
 
 My professional work revolves around designing reliable data architectures. Outside work, I'm interested in systems programming, parallel computing, machine learning, and computational physics.
 
